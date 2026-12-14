@@ -1,0 +1,192 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f6fa;
+    
+}
+
+/* Top Header */
+
+.top-header {
+    background: #5426cc;
+    color: white;
+    padding: 8px 0;
+    font-size: 12px;
+}
+
+/* Main Navbar */
+
+.main-navbar {
+    background: white;
+    padding: 15px 0;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.logo {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #5426cc;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo i {
+    font-size: 30px;
+}
+
+.logo span {
+    color: #ff8b26;
+}
+
+/* Search Bar */
+
+.search-box {
+    display: flex;
+    background: #f3f1fa;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e5e0f5;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 12px 15px;
+    width: 100%;
+    font-size: 13px;
+}
+
+.search-box button {
+    background: #642fe0;
+    color: white;
+    border: none;
+    padding: 0 22px;
+}
+
+/* Icons */
+
+.nav-icon {
+    color: #333;
+    text-decoration: none;
+    font-size: 20px;
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background: #ff7a18;
+    color: white;
+    font-size: 10px;
+    width: 18px;
+    height: 18px;
+    text-align: center;
+    line-height: 18px;
+    border-radius: 50%;
+}
+
+/* Navigation Links */
+
+.category-navbar {
+    background: #642fe0;
+}
+
+.category-navbar .nav-link {
+    color: white !important;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 15px 16px !important;
+}
+
+.category-navbar .nav-link:hover {
+    background: #5022c0;
+}
+
+/* Dropdown */
+
+.dropdown-menu {
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    min-width: 210px;
+}
+
+.dropdown-item {
+    font-size: 13px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.dropdown-item:hover {
+    background: #f1edff;
+    color: #642fe0;
+}
+
+/* Login Button */
+
+.login-btn {
+    border: 1px solid #642fe0;
+    color: #642fe0;
+    border-radius: 7px;
+    padding: 9px 17px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.register-btn {
+    background: #ff861e;
+    color: white;
+    border-radius: 7px;
+    padding: 10px 17px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.register-btn:hover {
+    background: #e76e0c;
+    color: white;
+}
+
+.login-btn:hover {
+    background: #642fe0;
+    color: white;
+}
+
+/* Mobile */
+
+@media(max-width: 991px) {
+
+    .search-box {
+        margin: 15px 0;
+    }
+
+    .category-navbar .navbar-nav {
+        padding: 10px 0;
+    }
+
+    .category-navbar .nav-link {
+        padding: 10px !important;
+    }
+
+    .header-actions {
+        padding: 10px 0;
+    }
+
+}
+
+.checked {
+  color: orange;
+}
