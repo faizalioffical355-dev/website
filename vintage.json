@@ -1,0 +1,71 @@
+
+{
+  "vintage": [
+    {
+      "id": 1,
+      "name": "Vintage Camera",
+      "category": "Electronics",
+      "price": 15000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPz6r9JBsh0xc0ScV9svAu34LunnMxPpxBY_ifp7ukYw&s=10",
+      "description": "Classic vintage film camera",
+      "stock": 10
+    },
+    {
+      "id": 2,
+      "name": "Vintage Watch",
+      "category": "Accessories",
+      "price": 8500,
+      "image": "https://png.pngtree.com/png-vector/20250119/ourmid/pngtree-old-fashioned-pocket-watch-design-png-image_15270603.png",
+      "description": "Classic antique wrist watch",
+      "stock": 5
+    },
+    
+    {
+      "id": 3,
+      "name": "Vintage Radio",
+      "category": "Electronics",
+      "price": 12000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwOcMYEL5dvWgHNiQGePwq1CvDh80vMQX_8LsHiDIjVaDCcCsFVB-4wfk4&s=10",
+      "description": "Retro wooden radio",
+      "stock": 8
+    },
+    {
+      "id": 4,
+      "name": "Vintage Leather Bag",
+      "category": "Fashion",
+      "price": 6500,
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/055/451/814/small/vintage-pocket-watch-with-roman-numerals-and-elegant-golden-casing-showcasing-intricate-craftsmanship-and-timeless-appeal-png.png",
+      "description": "Old style leather shoulder bag",
+      "stock": 12
+    },
+    {
+      "id": 5,
+      "name": "Vintage Bicycle",
+      "category": "Sports",
+      "price": 25000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiHXg9UmuyUR9DT6XiGzbzuN2cGZ3kBiimMl-okI9rpOMM7SrtAq3E1frT&s=10",
+      "description": "Classic retro bicycle",
+      "stock": 3
+    },
+     {
+      "id": 6,
+      "name": "Vintage Bicycle",
+      "category": "Sports",
+      "brand" : "rolex",
+      "price": 25000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiHXg9UmuyUR9DT6XiGzbzuN2cGZ3kBiimMl-okI9rpOMM7SrtAq3E1frT&s=10",
+      "description": "Classic retro bicycle",
+      "stock": 3
+    },
+    {
+      "id": 7,
+      "name": "faiz",
+      "category": "Sports",
+      "brand" : "rolex",
+      "price": 25000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiHXg9UmuyUR9DT6XiGzbzuN2cGZ3kBiimMl-okI9rpOMM7SrtAq3E1frT&s=10",
+      "description": "Classic retro bicycle",
+      "stock": 3
+    }
+  ]
+}
