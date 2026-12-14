@@ -1,0 +1,206 @@
+/* ========= CATEGORY SLIDER — append to the end of style1.css ========= */
+
+.category-section {
+    padding: 60px 0 80px;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+}
+
+.section-tag {
+    display: inline-block;
+    background: #f1edff;
+    color: #642fe0;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 50px;
+    margin-bottom: 8px;
+}
+
+.section-head h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #1d1b2e;
+    margin: 0;
+}
+
+.section-head h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin-top: 8px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #642fe0, #ff861e);
+}
+
+/* Arrows */
+
+.slider-arrows {
+    display: flex;
+    gap: 10px;
+}
+
+.slider-arrows button {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #e5e0f5;
+    background: #fff;
+    color: #642fe0;
+    transition: all .3s ease;
+}
+
+.slider-arrows button:hover {
+    background: #642fe0;
+    color: #fff;
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(100, 47, 224, .35);
+}
+
+/* Slider track */
+
+.category-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 20px 5px 35px;
+    scrollbar-width: none;
+}
+
+.category-slider::-webkit-scrollbar {
+    display: none;
+}
+
+/* Card */
+
+.category-card {
+    position: relative;
+    flex: 0 0 calc((100% - 100px) / 6);   /* 6 cards on desktop */
+    scroll-snap-align: start;
+    background: #fff;
+    border-radius: 18px;
+    padding: 22px 15px 20px;
+    text-align: center;
+    text-decoration: none;
+    overflow: hidden;
+    border: 1px solid #efeaff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+    transition: transform .4s ease, box-shadow .4s ease, border-color .4s ease;
+}
+
+/* gradient wash that fades in on hover */
+.category-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(160deg, #642fe0, #8b5cf6 60%, #ff861e);
+    opacity: 0;
+    transition: opacity .4s ease;
+    z-index: 0;
+}
+
+.category-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.cat-img {
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.cat-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform .5s ease;
+}
+
+.category-card h5 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1d1b2e;
+    margin-bottom: 2px;
+    transition: color .3s ease;
+}
+
+.category-card p {
+    font-size: 12px;
+    color: #8a869c;
+    margin-bottom: 10px;
+    transition: color .3s ease;
+}
+
+/* "Shop Now" slides up on hover */
+
+.cat-btn {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ff861e;
+    background: #fff;
+    padding: 7px 16px;
+    border-radius: 50px;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: all .4s ease;
+}
+
+.cat-btn i {
+    margin-left: 4px;
+    transition: transform .3s ease;
+}
+
+/* Hover state */
+
+.category-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(100, 47, 224, .3);
+    border-color: transparent;
+}
+
+.category-card:hover::before {
+    opacity: 1;
+}
+
+.category-card:hover .cat-img img {
+    transform: scale(1.15) rotate(-4deg);
+    filter: drop-shadow(0 12px 14px rgba(0, 0, 0, .3));
+}
+
+.category-card:hover h5,
+.category-card:hover p {
+    color: #fff;
+}
+
+.category-card:hover .cat-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.category-card:hover .cat-btn i {
+    transform: translateX(4px);
+}
+
+/* Responsive */
+
+@media (max-width: 1199px) {
+    .category-card { flex-basis: calc((100% - 60px) / 4); }  /* 4 cards */
+}
+
+@media (max-width: 767px) {
+    .category-card { flex-basis: calc((100% - 20px) / 2); }  /* 2 cards */
+    .section-head h2 { font-size: 26px; }
+    .cat-btn { opacity: 1; transform: none; }               /* no hover on touch */
+}
