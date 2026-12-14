@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <h1 class="text-center my-5">Vintage products</h1>
+
+    <form>
+        <div class="container-fluid">
+   <div class="row d-flex justify-content-evenly">
+            <div class="col-lg-4">
+                  <input type="search" placeholder="search..." class="form-control">
+            </div>
+            <div class="col-lg-3">
+                <select class="form-control">
+                    <option value="">Select Brand</option>
+                    <option value="">brand_1</option>
+                    <option value="">brand_2</option>
+                    <option value="">brand_3</option>
+                </select>
+            </div>
+
+             <div class="col-lg-3">
+                <select class="form-control">
+                    <option value="">Select A to Z</option>
+                    <option value="">A TO Z</option>
+                    <option value="">Z to A</option>
+                    
+                </select>
+            </div>
+           
+        </div>
+        </div>
+     
+       
+    </form>
+
+    <br><br>
+    <div class="container">
+        <div class="row" id="show_products">
+          
+        </div>
+    </div>
+
+
+    <script>
+        fetch("vintage.json")
+        .then(response => response.json())
+        .then(data => {
+
+            var i = 0;
+            var card = "";
+
+            for(i in data.vintage)
+        {
+            card += 
+            `  <div class="col-lg-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="${data.vintage[i].image}" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">${data.vintage[i].name}</h5>
+                         <h5 class="card-title">${data.vintage[i].brand}</h5>
+                        <p class="card-text">${data.vintage[i].price}</p>
+                        <a href="vintage_detail.html?id=${data.vintage[i].id}" class="btn btn-primary">View Detail </a>
+                    </div>
+                </div>
+            </div>
+            
+            `;
+        }
+        document.getElementById("show_products").innerHTML = card;
+
+
+        });
+    </script>
+</body>
+
+</html>
